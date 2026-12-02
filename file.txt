@@ -1,1 +1,1 @@
-comit 1
+Git and GitHub practice
