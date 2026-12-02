@@ -2,3 +2,4 @@ Git and GitHub practice
 
 1. version control basics
 2. git add -> git commit -> git status
+3. branching and merging test
