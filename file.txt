@@ -4,3 +4,4 @@ Git and GitHub practice
 2. git add -> git commit -> git status
 3. branching and merging test
 4. remote push and pull request
+5. lab practice done
